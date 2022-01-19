@@ -10,7 +10,7 @@ Por esto se decidió crear una ternaria de la cual creamos la tabla imparten
 # Modelo relacional
 A continuación se muestra el modelo relacional con los datos de cada tabla:
 
-![](https://photos.app.goo.gl/KaFdDbDAN3REk4xX7)
+![](https://files.catbox.moe/cfrkrw.png)
 
 # ¿Es el mismo diseño que en la práctica de JDBC? ¿Sí? ¿No? ¿Por qué?
 
