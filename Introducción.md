@@ -1,0 +1,3 @@
+YourClass es una aplicación multiplataforma diseñada con el lenguaje de programación Java con el objetivo de ayudar con la gestión de información de los centros educativos. 
+
+El diseño planteado ha sido elaborado teniendo en cuenta que el Centro de estudio quiere manejar la información de los alumnos, asignaturas y profesores. Cada profesor pertenece a un departamento del centro del cual tendremos un código identificador para cada uno de los departamentos. Al mismo tiempo el centro quiere saber que alumno tiene que asignatura con que profesor con cada curso que el alumno esté matriculado.
